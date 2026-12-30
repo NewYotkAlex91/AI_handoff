@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 대화 이어하기 — 개인정보처리방침 / Privacy Policy</title>
+<meta name="description" content="AI 대화 이어하기(멀티 AI 맥락 이동) 확장 프로그램의 개인정보처리방침 (한국어 / English)">
+<style>
+  :root {
+    color-scheme: light dark;
+    --bg: #f7f7f5;
+    --card: #ffffff;
+    --text: #1d1d1f;
+    --muted: #5f6368;
+    --line: #e3e3e0;
+    --accent: #0b6b4f;
+    --accent-soft: #e6f3ee;
+    --code-bg: #f1f1ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141514;
+      --card: #1c1e1d;
+      --text: #ececec;
+      --muted: #a3a8a5;
+      --line: #2d302f;
+      --accent: #6ed3ad;
+      --accent-soft: #1c2f28;
+      --code-bg: #242726;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+    -webkit-text-size-adjust: 100%;
+  }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 32px 20px 72px; }
+  header.page {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 28px 28px 22px;
+  }
+  .kicker {
+    font-size: 13px;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: .02em;
+    margin: 0 0 6px;
+  }
+  h1 { font-size: 26px; line-height: 1.35; margin: 0 0 10px; letter-spacing: -.01em; }
+  .meta { color: var(--muted); font-size: 14px; margin: 0; }
+  nav.lang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 18px;
+  }
+  nav.lang a {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    color: var(--text);
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  nav.lang a:hover { border-color: var(--accent); color: var(--accent); }
+  .toc {
+    margin: 22px 0 0;
+    padding: 14px 18px;
+    background: var(--accent-soft);
+    border-radius: 12px;
+    font-size: 14px;
+  }
+  .toc a { color: var(--accent); text-decoration: none; }
+  .toc a:hover { text-decoration: underline; }
+  section.doc {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 10px 28px 28px;
+    margin-top: 22px;
+  }
+  section.doc h2 {
+    font-size: 22px;
+    margin: 26px 0 6px;
+    letter-spacing: -.01em;
+  }
+  section.doc h3 {
+    font-size: 17px;
+    margin: 26px 0 6px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+  }
+  section.doc h3:first-of-type { border-top: 0; padding-top: 0; }
+  p { margin: 8px 0; }
+  ul { margin: 8px 0; padding-left: 22px; }
+  li { margin: 4px 0; }
+  code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    font-size: 0.92em;
+    background: var(--code-bg);
+    padding: 1px 5px;
+    border-radius: 5px;
+    word-break: break-all;
+  }
+  .note {
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    border-radius: 0 10px 10px 0;
+    padding: 12px 16px;
+    margin: 14px 0;
+  }
+  .note p { margin: 4px 0; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 12px 0;
+    font-size: 15px;
+  }
+  th, td {
+    text-align: left;
+    vertical-align: top;
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  th { font-weight: 700; white-space: nowrap; }
+  a { color: var(--accent); }
+  footer.page {
+    margin-top: 26px;
+    color: var(--muted);
+    font-size: 13px;
+    text-align: center;
+  }
+  @media (max-width: 560px) {
+    .wrap { padding: 18px 12px 56px; }
+    header.page, section.doc { padding-left: 18px; padding-right: 18px; border-radius: 14px; }
+    h1 { font-size: 22px; }
+    th { white-space: normal; }
+  }
+  @media print {
+    body { background: #fff; }
+    header.page, section.doc { border: 0; padding-left: 0; padding-right: 0; }
+    .toc, nav.lang { display: none; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="page">
+    <p class="kicker">AI 대화 이어하기 — 멀티 AI 맥락 이동 · 브라우저 확장 프로그램</p>
+    <h1>개인정보처리방침<br><span style="font-weight:500;font-size:.8em;color:var(--muted)">Privacy Policy</span></h1>
+    <p class="meta">최종 업데이트: 2026년 12월 30일 · 적용 버전: 0.5.0 · Last updated: December 30, 2026 · Applies to version 0.5.0</p>
+    <nav class="lang" aria-label="언어 선택 / Language">
+      <a href="#ko">한국어</a>
+      <a href="#en">English</a>
+      <a href="mailto:laehong123@gmail.com">laehong123@gmail.com</a>
+    </nav>
+    <div class="toc">
+      <a href="#ko"># 한국어</a> &nbsp;·&nbsp; <a href="#en"># English</a>
+    </div>
+  </header>
+
+  <!-- ================= 한국어 ================= -->
+  <section class="doc" id="ko" lang="ko">
+    <h2>개인정보처리방침 (한국어)</h2>
+    <p>'AI 대화 이어하기 — 멀티 AI 맥락 이동'(이하 "확장 프로그램")은 이용자의 개인정보를 소중히 다루며, 아래와 같이 정보를 처리합니다. 이 방침은 Chrome · Microsoft Edge · Firefox용 확장 프로그램 모두에 적용됩니다.</p>
+
+    <h3>1. 수집하지 않는 정보</h3>
+    <p>이 확장 프로그램은 개발자 서버를 운영하지 않으며, 어떤 개인정보도 외부 서버로 전송·수집·판매·공유하지 않습니다. 이용자의 이름, 이메일, 전화번호, 계정 비밀번호, 결제 정보, 위치 정보를 요구하거나 저장하지 않습니다. 광고·추적·분석 도구를 사용하지 않습니다.</p>
+    <p>유일한 외부 통신은 이용자가 Pro 라이선스 키를 <strong>직접 입력해 활성화를 누른 경우</strong>(또는 재검증·해제를 요청한 경우)에 해당 키를 결제 라이선스 서버(Gumroad)로 보내는 것입니다(아래 6항).</p>
+
+    <h3>2. 브라우저 안에만 저장되는 정보</h3>
+    <p>아래 정보는 오직 이용자의 브라우저 로컬 저장소(<code>chrome.storage.local</code> · <code>browser.storage.local</code>)에만 저장되며, 이용자의 기기를 떠나지 않습니다.</p>
+    <ul>
+      <li>이용자가 저장을 누른 대화: <strong>제목, 본문 메시지, 출처 AI 서비스 이름, 대화 날짜, 원본 주소(있는 경우), 태그·요약·결정 사항</strong></li>
+      <li>이용자가 직접 적은 메모, 프로젝트 이름, 상단 고정 여부, 내 지시문 프리셋</li>
+      <li>AI별 오늘 사용 횟수와 한도 도달 표시</li>
+      <li>'열고 바로 입력하기'를 누를 때 만들어지는 1회용 자동 입력 값(5분 뒤 무효)</li>
+      <li>(Pro를 활성화한 경우) 라이선스 키·활성화 시각·마지막 검증 시각·상태 — 저장소 키 <code>vault:license</code></li>
+    </ul>
+    <ul>
+      <li>대화 내용은 이용자가 해당 AI 서비스 화면에서 확장의 "금고에 저장" 버튼을 누를 때만 브라우저 안으로 읽어옵니다.</li>
+      <li>이 데이터는 개발자나 제3자가 볼 수 없습니다.</li>
+      <li>이용자가 직접 내보내기(JSON · .md)를 누른 경우에만 이용자의 기기로 파일이 저장됩니다.</li>
+    </ul>
+    <div class="note">
+      <p><strong>핵심:</strong> 대화 내용·제목·메시지는 브라우저 로컬에만 저장되며, 개발자 서버로 절대 전송되지 않습니다.</p>
+    </div>
+
+    <h3>3. 저장한 데이터의 삭제</h3>
+    <p>이용자는 확장 화면에서 대화를 하나씩 삭제할 수 있으며, 확장을 제거하면 로컬 저장소에 저장된 모든 데이터가 브라우저에 의해 삭제됩니다. 브라우저 설정에서 확장 데이터를 직접 지울 수도 있습니다.</p>
+
+    <h3>4. 권한 사용 목적</h3>
+    <table>
+      <thead><tr><th>권한</th><th>사용 목적</th></tr></thead>
+      <tbody>
+        <tr><td><code>storage</code>, <code>unlimitedStorage</code></td><td>대화와 설정을 브라우저 로컬에 저장</td></tr>
+        <tr><td><code>sidePanel</code> (Chrome · Edge) / <code>sidebar_action</code> (Firefox)</td><td>확장의 메인 화면(대화 목록·검색·이어하기 프롬프트)을 브라우저 사이드 패널 또는 사이드바에 표시</td></tr>
+        <tr><td><code>activeTab</code></td><td>이용자가 "현재 페이지 저장"을 누른 순간의 활성 탭에서 대화 읽기</td></tr>
+        <tr><td><code>host_permissions</code> (AI 사이트)</td><td>chatgpt.com, claude.ai, gemini.google.com, perplexity.ai, www.perplexity.ai, wrtn.ai, muse.ai, grok.com, chat.deepseek.com — 해당 AI 페이지에서 대화를 읽어 저장하고, "열고 바로 입력하기"로 연 페이지의 입력창에 이어하기 프롬프트를 미리 채워 넣기 위해 사용</td></tr>
+        <tr><td><code>host_permissions</code> (라이선스 API)</td><td><code>api.gumroad.com</code>(및 예비 결제 경로 <code>api.lemonsqueezy.com</code>) — 이용자가 입력한 Pro 라이선스 키의 활성화·재검증·해제 요청에만 사용. 대화 내용은 전송하지 않으며, 라이선스 키를 입력하지 않으면 호출되지 않음</td></tr>
+      </tbody>
+    </table>
+
+    <h3>5. 자동 입력에 대한 안내</h3>
+    <p>"열고 바로 입력하기"는 대상 AI의 새 탭을 열고 입력창에 이어하기 프롬프트를 채워 둘 뿐, 자동으로 전송(Enter/전송 버튼 클릭)하지 않습니다. 전송 여부는 이용자가 확인 후 직접 결정합니다.</p>
+
+    <h3>6. 라이선스 키 전송 (Pro)</h3>
+    <p><strong>대화 내용은 절대 외부로 전송되지 않습니다.</strong> Pro 라이선스 키는 다음 경우에만 결제 라이선스 서버로 전송됩니다.</p>
+    <ul>
+      <li><strong>활성화:</strong> 이용자가 라이선스 키를 직접 입력해 <em>활성화</em>를 누른 경우 — 해당 키와 상품 ID를 Gumroad 라이선스 API(<code>https://api.gumroad.com/v2/licenses/verify</code>)로 전송</li>
+      <li><strong>재검증:</strong> 활성화 후 마지막 검증으로부터 24시간이 지나 사이드 패널을 열 때 최대 1회 자동 시도, 또는 "지금 다시 확인" 버튼 — 같은 Gumroad 라이선스 API로 키와 상품 ID를 전송</li>
+      <li><strong>해제:</strong> 이용자가 "이 기기에서 해제"를 누른 경우 — 현재 Gumroad 빌드는 이 기기의 로컬 라이선스 저장만 삭제하며, 키를 외부로 보내지 않습니다.</li>
+    </ul>
+    <p>그 밖의 경우에는 키를 전송하지 않으며, 키는 이용자의 브라우저 로컬 저장소에만 보관됩니다. 결제(카드 정보 입력·환불 등)는 Gumroad의 결제 페이지에서 처리되며, 결제 정보는 Gumroad의 개인정보처리방침을 따릅니다. 확장 프로그램은 카드 정보를 받지 않습니다.</p>
+
+    <h3>7. 제3자 서비스</h3>
+    <p>이 확장은 ChatGPT, Claude, Gemini, Perplexity, 뤼튼, Muse, Grok, DeepSeek 페이지에서 동작하지만 각 서비스의 계정·서버와는 어떤 정보도 주고받지 않습니다. 각 서비스의 개인정보처리방침은 해당 서비스가 정합니다.</p>
+    <p>Pro 라이선스 확인을 위해 Gumroad의 라이선스 API를 호출하며, 이때 전송되는 정보는 위 6항에 적힌 라이선스 키와 상품 ID뿐입니다. 이 확장은 각 AI 서비스 및 Gumroad와 제휴하거나 공식 승인을 받은 제품이 아닙니다.</p>
+
+    <h3>8. Firefox 부가 기능 데이터 수집 선언</h3>
+    <p>Firefox 부가 기능(AMO) 배포본의 <code>browser_specific_settings.gecko.data_collection_permissions</code> 선언은 위 내용과 같습니다.</p>
+    <ul>
+      <li><strong>필수(required): 없음 (<code>none</code>)</strong> — 확장 기능은 어떤 데이터도 외부로 보내지 않고 동작합니다.</li>
+      <li><strong>선택(optional): 인증 정보 (<code>authenticationInfo</code>)</strong> — 이용자가 Pro 활성화를 위해 직접 입력하고 <em>활성화</em>를 누른 라이선스 키에 한합니다.</li>
+    </ul>
+
+    <h3>9. 방침 변경</h3>
+    <p>내용이 바뀌면 이 페이지에 최신 방침과 최종 업데이트 날짜를 게시합니다.</p>
+
+    <h3>10. 문의</h3>
+    <p>개인정보처리방침에 관한 문의: <a href="mailto:laehong123@gmail.com">laehong123@gmail.com</a></p>
+  </section>
+
+  <!-- ================= English ================= -->
+  <section class="doc" id="en" lang="en">
+    <h2>Privacy Policy (English)</h2>
+    <p>"AI Conversation Handoff — Multi-AI Context Transfer" (the "Extension") does not collect, sell, or share any personal information, and the developer operates no server. This policy applies to the Extension for Chrome, Microsoft Edge, and Firefox.</p>
+
+    <h3>1. Information we do NOT collect</h3>
+    <p>The Extension does not send conversation content off your device. It does not ask for or store your name, email address, phone number, account passwords, payment information, or location. It uses no advertising, tracking, or analytics tools.</p>
+    <p>The only outbound request is sending a Pro license key that you typed yourself to the payment license server (Gumroad) when you press <strong>Activate</strong> (or request revalidation or deactivation) — see section 6.</p>
+
+    <h3>2. Information stored only in your browser</h3>
+    <p>The following information is stored <strong>only</strong> in your browser's local storage (<code>chrome.storage.local</code> / <code>browser.storage.local</code>) and never leaves your device:</p>
+    <ul>
+      <li>Conversations you choose to save: <strong>title, message text, source AI service name, date, original URL when available, tags, summary and decisions</strong></li>
+      <li>Notes you write yourself, project names, pin state, and your custom instruction presets</li>
+      <li>Today's per-AI question counts and limit-reached flags</li>
+      <li>A one-time autofill value created when you press "Open and fill in" (expires after 5 minutes)</li>
+      <li>(if Pro is activated) the license key, activation time, last validation time and state — storage key <code>vault:license</code></li>
+    </ul>
+    <ul>
+      <li>Conversations are read into the browser only when you press the "Save to vault" button on that AI page.</li>
+      <li>This data is not visible to the developer or any third party.</li>
+      <li>Files are downloaded to your device only when you press Export (JSON / .md).</li>
+    </ul>
+    <div class="note">
+      <p><strong>Key point:</strong> Conversation content, titles and messages stay in your browser's local storage and are never sent to a developer server.</p>
+    </div>
+
+    <h3>3. Deleting your data</h3>
+    <p>You can delete any saved conversation from the Extension screen. Removing the Extension deletes all data in local storage by action of the browser. You can also clear the Extension's data from your browser settings.</p>
+
+    <h3>4. Permissions</h3>
+    <table>
+      <thead><tr><th>Permission</th><th>Purpose</th></tr></thead>
+      <tbody>
+        <tr><td><code>storage</code>, <code>unlimitedStorage</code></td><td>Store conversations and settings locally in the browser</td></tr>
+        <tr><td><code>sidePanel</code> (Chrome, Edge) / <code>sidebar_action</code> (Firefox)</td><td>Show the Extension's main interface (conversation list, search, handoff prompt) in the browser side panel or sidebar</td></tr>
+        <tr><td><code>activeTab</code></td><td>Read the conversation on the active tab at the moment you press "Save current page"</td></tr>
+        <tr><td><code>host_permissions</code> (AI sites)</td><td>chatgpt.com, claude.ai, gemini.google.com, perplexity.ai, www.perplexity.ai, wrtn.ai, muse.ai, grok.com, chat.deepseek.com — read and save the conversation on those AI sites, and pre-fill the handoff prompt into the input box of the page opened by "Open and fill in"</td></tr>
+        <tr><td><code>host_permissions</code> (license APIs)</td><td><code>api.gumroad.com</code> (and the reserved payment path <code>api.lemonsqueezy.com</code>) — used only to activate, revalidate or deactivate the Pro license key you entered. No conversation content is sent there, and it is never called unless you enter a license key</td></tr>
+      </tbody>
+    </table>
+
+    <h3>5. Autofill behavior</h3>
+    <p>"Open and fill in" opens a new tab for the target AI and fills its input box with the handoff prompt. It <strong>never</strong> sends the message automatically (no Enter key, no send button click). You decide whether to send it.</p>
+
+    <h3>6. License key transmission (Pro)</h3>
+    <p><strong>Conversation content is never sent off your device.</strong> A Pro license key is sent to the payment license server only when:</p>
+    <ul>
+      <li><strong>Activation:</strong> you type a license key and press <em>Activate</em> — the key and product ID are sent to the Gumroad license API (<code>https://api.gumroad.com/v2/licenses/verify</code>);</li>
+      <li><strong>Revalidation:</strong> at most once when the side panel is opened more than 24 hours after the last check, or when you press "Check again" — the key and product ID are sent to the same Gumroad license API; the check runs at most once per 24 hours;</li>
+      <li><strong>Deactivation:</strong> when you press "Deactivate this device" — in the current Gumroad build only the local license record on this device is removed; no key is sent.</li>
+    </ul>
+    <p>In all other cases the key is not transmitted and stays in your browser's local storage. Payment (card details, refunds) is handled on Gumroad's checkout page under Gumroad's privacy policy. The Extension never receives card information.</p>
+
+    <h3>7. Third-party services</h3>
+    <p>The Extension works on ChatGPT, Claude, Gemini, Perplexity, Wrtn, Muse, Grok and DeepSeek pages but exchanges no information with their accounts or servers. Each service's own privacy policy governs its service.</p>
+    <p>For Pro license checks it calls Gumroad's license API and sends only the license key and product ID described in section 6. The Extension is not affiliated with or endorsed by any of these AI services or by Gumroad.</p>
+
+    <h3>8. Firefox add-on data collection declaration</h3>
+    <p>The <code>browser_specific_settings.gecko.data_collection_permissions</code> declaration of the Firefox (AMO) build reflects the same facts:</p>
+    <ul>
+      <li><strong>required: none</strong> — the Extension works without sending any data off the device.</li>
+      <li><strong>optional: <code>authenticationInfo</code></strong> — only the license key you enter and submit by pressing <em>Activate</em> for Pro.</li>
+    </ul>
+
+    <h3>9. Changes to this policy</h3>
+    <p>Any changes will be posted on this page together with the last updated date.</p>
+
+    <h3>10. Contact</h3>
+    <p>Questions about this policy: <a href="mailto:laehong123@gmail.com">laehong123@gmail.com</a></p>
+  </section>
+
+  <footer class="page">
+    AI 대화 이어하기 — 멀티 AI 맥락 이동 · v0.5.0 · <a href="mailto:laehong123@gmail.com">laehong123@gmail.com</a>
+  </footer>
+</div>
+</body>
+</html>
